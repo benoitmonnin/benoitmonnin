@@ -1,7 +1,7 @@
 
 # Hi, I'm Benoit 👋
 
-### Cybersecurity | Cloud Security | AWS | Python | Linux
+Cybersecurity | Cloud Security | AWS | Python | Linux | Windows
 
 I'm developing my expertise in cybersecurity and cloud security through hands-on technical projects, practical labs, and continuous learning.
 
@@ -50,6 +50,24 @@ A hands-on cybersecurity project focused on vulnerability assessment, Linux serv
 
 **Key achievement:** 60% reduction in initially identified exposed TCP ports while preserving application functionality.
 
+### 🪟 [Windows Security Enumeration and Audit](https://github.com/benoitmonnin/Windows-Security-Enumeration-and-Audit)
+
+A hands-on Windows cybersecurity project focused on system enumeration, privilege management, access control and SMB security auditing.
+
+**Highlights:**
+
+- PowerShell system and filesystem enumeration
+- Local users, security groups and SID analysis
+- RDP and certificate trust
+- UAC and administrator access tokens
+- NTFS permissions, ACL inheritance and SDDL
+- SMB network share enumeration
+- SMB signing and encryption configuration auditing
+- Security assessment and hardening recommendations
+- 14 sanitized technical evidence screenshots
+
+**Key achievement:** Discovery of all six CTF flags and completion of an additional read-only SMB security configuration audit.
+
 
 ## 🛠️ Technical Skills
 
@@ -60,6 +78,10 @@ A hands-on cybersecurity project focused on vulnerability assessment, Linux serv
 **Security Tools:** Kali Linux, Nmap, UFW, nftables, Fail2ban
 
 **Linux Security:** Systemd, SSH, ED25519, service hardening, authentication and log analysis
+
+**Windows Security:** PowerShell, UAC, NTFS, ACL, SDDL, SID, RDP, local users and groups, SMB security auditing
+
+**Security Auditing:** System enumeration, access control assessment, privilege management, security configuration review and hardening recommendations
 
 **Container Security:** Docker, Docker Compose, container network isolation, C2C communication
 
