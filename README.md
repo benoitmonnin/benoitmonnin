@@ -68,6 +68,25 @@ A hands-on Windows cybersecurity project focused on system enumeration, privileg
 
 **Key achievement:** Discovery of all six CTF flags and completion of an additional read-only SMB security configuration audit.
 
+### 🔍 [Windows Manual Security Audit](https://github.com/benoitmonnin/Windows-Manual-Security-Audit)
+
+A hands-on, read-only security assessment of a simulated legacy Windows Server environment, focusing on manual enumeration, privilege escalation risk assessment and network attack surface analysis.
+
+**Highlights:**
+
+- Docker lab deployment using Jedha CLI and Kali Linux
+- SSH connectivity and PowerShell Core
+- Operating system lifecycle and patch inventory assessment
+- Local users, security groups and privileged account analysis
+- Service and running process enumeration
+- Network interfaces, listening ports and SMB share analysis
+- Principle of least privilege assessment
+- Security risk classification and hardening recommendations
+- Reusable read-only PowerShell enumeration script
+- 19 sanitized technical evidence screenshots
+
+**Key achievement:** Completion of all four required audit areas and documentation of nine preliminary security findings (five high-priority and four medium-priority observations), without exploitation or configuration changes.
+
 
 ## 🛠️ Technical Skills
 
@@ -79,9 +98,9 @@ A hands-on Windows cybersecurity project focused on system enumeration, privileg
 
 **Linux Security:** Systemd, SSH, ED25519, service hardening, authentication and log analysis
 
-**Windows Security:** PowerShell, UAC, NTFS, ACL, SDDL, SID, RDP, local users and groups, SMB security auditing
+**Windows Security:** PowerShell, UAC, NTFS, ACL, SDDL, SID, RDP, SSH, local users and groups, service and process enumeration, SMB security auditing
 
-**Security Auditing:** System enumeration, access control assessment, privilege management, security configuration review and hardening recommendations
+**Security Auditing:** Manual system enumeration, access control assessment, privilege escalation risk assessment, software lifecycle assessment, network attack surface analysis, risk classification, security configuration review and hardening recommendations
 
 **Container Security:** Docker, Docker Compose, container network isolation, C2C communication
 
