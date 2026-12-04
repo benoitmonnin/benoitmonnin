@@ -87,6 +87,28 @@ A hands-on, read-only security assessment of a simulated legacy Windows Server e
 
 **Key achievement:** Completion of all four required audit areas and documentation of nine preliminary security findings (five high-priority and four medium-priority observations), without exploitation or configuration changes.
 
+### 🛡️ [Windows Malware Persistence Analysis](https://github.com/benoitmonnin/Windows-Malware-Persistence-Analysis)
+
+A hands-on defensive cybersecurity investigation focused on Windows registry persistence, executable masquerading, endpoint monitoring and targeted security remediation.
+
+**Highlights:**
+
+- Windows Registry autostart investigation (HKLM and HKCU)
+- Suspicious executable metadata analysis
+- Authenticode digital signature verification
+- SHA-256 executable integrity verification
+- NTFS permissions and ACL inheritance analysis
+- File ownership security and remediation
+- Windows filesystem audit policy configuration
+- SACL auditing implementation using PowerShell
+- Windows Security Event ID 4663 analysis
+- Targeted persistence removal and verification
+- Reusable PowerShell investigation and auditing scripts
+- 16 technical evidence screenshots
+
+**Key achievement:** Identification of three security findings, analysis of two Windows Security Event 4663 records, successful removal of a suspicious registry persistence entry and associated executable, with matching initial and final SHA-256 hashes before deletion.
+
+
 
 ## 🛠️ Technical Skills
 
@@ -109,6 +131,8 @@ A hands-on, read-only security assessment of a simulated legacy Windows Server e
 **Infrastructure:** Linux, Ubuntu Server, Nginx, Gunicorn, VMware, Git, GitHub
 
 **Networking:** TCP/IP, subnets, routing, firewalls, VPN, WireGuard
+
+**Endpoint Security & Incident Response:** Windows Registry, malware persistence detection, executable masquerading analysis, Authenticode, SHA-256, NTFS hardening, file ownership security, SACL auditing, Windows Security Event 4663 and targeted remediation.
 
 
 ## 🎯 Professional Objectives
