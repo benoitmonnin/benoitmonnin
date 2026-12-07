@@ -108,6 +108,26 @@ A hands-on defensive cybersecurity investigation focused on Windows registry per
 
 **Key achievement:** Identification of three security findings, analysis of two Windows Security Event 4663 records, successful removal of a suspicious registry persistence entry and associated executable, with matching initial and final SHA-256 hashes before deletion.
 
+### 🛡️ [Windows Kernel Driver Security Analysis](https://github.com/benoitmonnin/Windows-Kernel-Driver-Security-Analysis)
+
+A hands-on defensive cybersecurity investigation focused on Windows kernel driver security, unsigned driver detection, binary integrity and potential driver masquerading.
+
+**Highlights:**
+
+- Windows kernel and device driver enumeration
+- Disk and network driver identification
+- Sysinternals Sigcheck signature analysis
+- Suspicious driver detection
+- Driver masquerading and metadata analysis
+- Authenticode digital signature verification
+- SHA-256 binary integrity verification
+- Static binary analysis using Sysinternals Strings
+- Windows driver registration and service state analysis
+- NTFS permissions assessment
+- Read-only PowerShell investigation script
+- 13 technical evidence screenshots
+
+**Key achievement:** Identification of two unsigned files, including one suspicious driver binary and one empty file, with three documented security findings and matching SHA-256 hashes across investigation tools. No driver loading, exploitation or modification was performed.
 
 
 ## 🛠️ Technical Skills
@@ -133,6 +153,8 @@ A hands-on defensive cybersecurity investigation focused on Windows registry per
 **Networking:** TCP/IP, subnets, routing, firewalls, VPN, WireGuard
 
 **Endpoint Security & Incident Response:** Windows Registry, malware persistence detection, executable masquerading analysis, Authenticode, SHA-256, NTFS hardening, file ownership security, SACL auditing, Windows Security Event 4663 and targeted remediation.
+
+**Windows Kernel & Driver Security:** Kernel and device driver enumeration, Sysinternals Sigcheck, Strings, unsigned driver detection, driver masquerading analysis, binary metadata inspection, Authenticode, SHA-256, driver service registration and static binary analysis.
 
 
 ## 🎯 Professional Objectives
