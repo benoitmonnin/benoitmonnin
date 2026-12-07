@@ -129,6 +129,27 @@ A hands-on defensive cybersecurity investigation focused on Windows kernel drive
 
 **Key achievement:** Identification of two unsigned files, including one suspicious driver binary and one empty file, with three documented security findings and matching SHA-256 hashes across investigation tools. No driver loading, exploitation or modification was performed.
 
+### 🛡️ [Windows DLL Injection Security Analysis](https://github.com/benoitmonnin/Windows-DLL-Injection-Security-Analysis)
+
+A hands-on defensive cybersecurity investigation focused on Windows DLL architecture, binary integrity, process module enumeration and DLL injection detection methodology.
+
+**Highlights:**
+
+- Windows x64 DLL compilation using Microsoft Visual Studio
+- C source code analysis
+- Portable Executable (PE32+) binary inspection
+- Analysis of six PE memory sections
+- ASLR and DEP security characteristics
+- Authenticode digital signature verification
+- SHA-256 binary fingerprinting
+- Live Windows process module enumeration
+- Suspicious DLL identification methodology
+- Digital signature verification of 122 Notepad modules
+- Two reusable defensive PowerShell scripts
+- 16 technical evidence screenshots
+
+**Key achievement:** Successful compilation and static analysis of a custom x64 DLL, enumeration of 122 Notepad modules with 100% valid file signature results, and establishment of a defensive module baseline. No remote DLL injection was performed.
+
 
 ## 🛠️ Technical Skills
 
@@ -155,6 +176,8 @@ A hands-on defensive cybersecurity investigation focused on Windows kernel drive
 **Endpoint Security & Incident Response:** Windows Registry, malware persistence detection, executable masquerading analysis, Authenticode, SHA-256, NTFS hardening, file ownership security, SACL auditing, Windows Security Event 4663 and targeted remediation.
 
 **Windows Kernel & Driver Security:** Kernel and device driver enumeration, Sysinternals Sigcheck, Strings, unsigned driver detection, driver masquerading analysis, binary metadata inspection, Authenticode, SHA-256, driver service registration and static binary analysis.
+
+**Windows Internals & DLL Security:** C compilation, Microsoft Visual Studio, PE32+ binary analysis, DLL memory sections, ASLR, DEP, Authenticode, SHA-256 fingerprinting, process module enumeration and defensive DLL injection detection methodology.
 
 
 ## 🎯 Professional Objectives
