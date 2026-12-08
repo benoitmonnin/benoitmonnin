@@ -150,6 +150,31 @@ A hands-on defensive cybersecurity investigation focused on Windows DLL architec
 
 **Key achievement:** Successful compilation and static analysis of a custom x64 DLL, enumeration of 122 Notepad modules with 100% valid file signature results, and establishment of a defensive module baseline. No remote DLL injection was performed.
 
+### 🛡️ [Windows Threat Hunting & Incident Analysis](https://github.com/benoitmonnin/Windows-Threat-Hunting-Incident-Analysis)
+
+A hands-on Blue Team and DFIR investigation focused on Windows Security Event Logs, attack reconstruction, privilege escalation indicators and incident response.
+
+**Highlights:**
+
+- Windows local user and administrator account auditing
+- Archived Windows Security Event Log (EVTX) analysis
+- SHA-256 forensic evidence integrity verification
+- Analysis of 470 security events
+- Investigation of 102 process creation records
+- Authentication and logon event correlation
+- Parent-child process tree reconstruction
+- Windows Installer privilege escalation investigation
+- LOCAL SYSTEM security identity verification
+- Potential credential access investigation
+- Hidden forensic artifact identification
+- Security Event ID 1102 log clearing investigation
+- MITRE ATT&CK technique mapping
+- Read-only PowerShell forensic investigation script
+- 14 technical evidence screenshots
+- Comprehensive compromise report in PDF, Word and Markdown
+
+**Key achievement:** Reconstruction of a simulated Windows security incident through historical event correlation, identification of SYSTEM-level ProcDump activity, documentation of five security findings and six MITRE ATT&CK mappings, with matching initial and final EVTX SHA-256 fingerprints. Actual credential extraction was not established.
+
 
 ## 🛠️ Technical Skills
 
@@ -178,6 +203,8 @@ A hands-on defensive cybersecurity investigation focused on Windows DLL architec
 **Windows Kernel & Driver Security:** Kernel and device driver enumeration, Sysinternals Sigcheck, Strings, unsigned driver detection, driver masquerading analysis, binary metadata inspection, Authenticode, SHA-256, driver service registration and static binary analysis.
 
 **Windows Internals & DLL Security:** C compilation, Microsoft Visual Studio, PE32+ binary analysis, DLL memory sections, ASLR, DEP, Authenticode, SHA-256 fingerprinting, process module enumeration and defensive DLL injection detection methodology.
+
+**Threat Hunting & DFIR:** Windows Security Event Logs (EVTX), Event IDs 4624, 4688 and 1102, authentication analysis, process tree reconstruction, PID/PPID correlation, privilege escalation investigation, SYSTEM security context verification, forensic artifact identification, SHA-256 evidence integrity, MITRE ATT&CK mapping, incident investigation reporting and remediation planning.
 
 
 ## 🎯 Professional Objectives
